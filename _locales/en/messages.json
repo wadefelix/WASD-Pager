@@ -5,8 +5,8 @@
   },
 
   "extensionDescription": {
-    "message": "Page Flipping Helper Extension for Firefox.\n*A - PagePrevious\n*D - PageNext\nW - PageUp\nS - PageDown\nQ - goto the top of page\nE - goto the end of page\n* - need to be configured. Using [RegExp] to match the [Site], and [querySelector] to find the corresponding Document Elements.",
-    "description": "Description of the add-on."
+    "message": "Page Flipping Helper",
+    "description": "*A - PagePrevious\n*D - PageNext\nW - PageUp\nS - PageDown\nQ - goto the top of page\nE - goto the end of page\n* - need to be configured. Using [RegExp] to match the [Site], and [querySelector] to find the corresponding Document Elements.",
   },
   
   "stringSave": {

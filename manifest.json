@@ -1,15 +1,13 @@
 {
-  "manifest_version": 2,
+  "manifest_version": 3,
   "name": "__MSG_extensionName__",
-  "version": "0.2.1",
+  "version": "0.2.2",
 
   "description": "__MSG_extensionDescription__",
   "default_locale": "en",
   "homepage_url": "https://github.com/wadefelix/WASD-Pager",
 
-  "developer": {
-    "name": "Ren Wei"
-  },
+  "author": "Ren Wei",
   
   "icons": {
     "16": "icons/page-16.png",
@@ -28,13 +26,13 @@
     "storage"
   ],
   
-  "browser_action": {
+  "action": {
     "default_icon": "icons/page-32-colored.png",
     "default_title": "WASD Enbled"
   },
   
   "background": {
-    "scripts": ["background.js"]
+    "service_worker": "background.js"
   },
   
   "options_ui": {
